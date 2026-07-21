@@ -1,12 +1,7 @@
-# Webpack-template-repo
+# Recursion
 
-Template webpack repository to start a new project quickly.
-
-## Create a repository from a template
-
-1. Navigate to the main page of this repository.
-2. Above the file list, click **Use this template**.
-3. Select **Create a new repository**.
+A repo to practice recursion problems. Not only did I wrote recursion code but also test cases and made them pass!
+Implemented fibonacci and merge sort with recursion.
 
 ## Install required dependencies
 
@@ -14,14 +9,8 @@ Template webpack repository to start a new project quickly.
 npm install
 ```
 
-## Bundle/Build code
+## To test
 
 ```bash
-npm run build
-```
-
-## Start server
-
-```bash
-npm run dev
+npm test *.test.js
 ```
